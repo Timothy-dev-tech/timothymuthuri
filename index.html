@@ -3,7 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Timothy Muthuri | Frontend Developer</title>
+    <title>Timothy Muthuri | Frontend &amp; Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Timothy Muthuri is a Computer Science student in Kenya building responsive web interfaces and the APIs behind them with React, TypeScript, Node.js and MongoDB."
+    />
+    <meta name="theme-color" content="#2A6A8F" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,12 +24,11 @@
           >T<span class="logo__accent">M</span></a
         >
 
-        <nav class="site-nav" id="site-nav">
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
           <ul>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#resume">Resume</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -48,138 +52,94 @@
       <section id="home" class="hero">
         <div class="container">
           <div class="hero-content">
+            <p class="status-pill">
+              Open to internships and junior developer roles
+            </p>
             <h1>Timothy Muthuri</h1>
             <h2>
-              CS Student <span class="arrow">&rarr;</span> Frontend Developer
+              CS Student <span class="arrow">&rarr;</span> Software Developer
             </h2>
-            <p>
-              I build clean, responsive web interfaces for business websites and
-              web applications &mdash; with HTML, CSS, and JavaScript.
+            <p class="hero-lead">
+              I build responsive web interfaces and the APIs behind them with
+              React, TypeScript, Node.js and MongoDB. Second-year Computer
+              Science student at Karatina University, Kenya.
             </p>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn--primary">View my work</a>
+              <a
+                href="assets/Timothy-resume.pdf"
+                download
+                class="btn btn--secondary"
+                >Download résumé</a
+              >
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- ABOUT -->
-      <section id="about">
+      <!-- WORK -->
+      <section id="work">
         <div class="container">
-          <div class="about-content">
-            <h2>About</h2>
-            <p>
-              I'm a Computer Science student at Karatina University with a
-              growing focus on frontend development. I build clean, responsive,
-              and purposeful web interfaces.
-            </p>
-            <p>
-              Right now, I'm strengthening my foundations in HTML and CSS by
-              building real projects from scratch.
-            </p>
-            <p>
-              This portfolio is one of those projects &mdash; a space to
-              document my growth, showcase my work, and apply what I learn.
-            </p>
-          </div>
-        </div>
-      </section>
+          <h2>Selected Work</h2>
 
-      <!-- SERVICES -->
-      <section id="services">
-        <div class="container">
-          <div class="services-content">
-            <h2>Services</h2>
-            <ul class="services-list">
-              <li class="service-item">
-                <span class="service-item__number">01</span>
-                <div class="service-item__body">
-                  <h3>Website Design &amp; Development</h3>
-                  <p>
-                    Responsive, from-scratch sites for businesses and personal
-                    brands, built with clean HTML/CSS.
-                  </p>
-                  <ul class="service-item__tags">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>Responsive Web Design</li>
-                  </ul>
-                </div>
-              </li>
-              <li class="service-item">
-                <span class="service-item__number">02</span>
-                <div class="service-item__body">
-                  <h3>Web App Interfaces</h3>
-                  <p>
-                    Frontend interfaces for web applications, from static
-                    layouts to interactive, stateful UI.
-                  </p>
-                  <ul class="service-item__tags">
-                    <li>HTML</li>
-                    <li>CSS</li>
-                  </ul>
-                </div>
-              </li>
-              <li class="service-item">
-                <span class="service-item__number">03</span>
-                <div class="service-item__body">
-                  <h3>Website Maintenance &amp; Repair</h3>
-                  <p>
-                    Updates, fixes, and improvements to existing sites — content
-                    changes, responsive fixes, accessibility passes.
-                  </p>
-                  <ul class="service-item__tags">
-                    <li>Git &amp; GitHub</li>
-                  </ul>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <!-- PROJECTS -->
-      <section id="projects">
-        <div class="container">
-          <div class="projects-content">
-            <h2>Projects</h2>
+          <div class="work-group">
+            <h3 class="section-label">Personal projects</h3>
 
             <div class="projects-grid">
               <article class="project-card">
                 <a
-                  href="https://timothy-dev-tech.github.io/timothymuthuri/"
+                  href="https://timothy-dev-tech.github.io/LOGIN-PAGE-PROJECT/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="project-card__image-link"
+                  tabindex="-1"
+                  aria-hidden="true"
                 >
                   <img
-                    src="img/portfolio-preview.png"
-                    alt="timPortfolio website preview showing the hero section"
+                    src="img/login-page-preview.png"
+                    alt=""
                     class="project-card__image"
                     loading="lazy"
                   />
                 </a>
                 <div class="project-card__body">
-                  <h3>
+                  <p class="badge badge--progress">In progress</p>
+                  <h4>Login Page Project</h4>
+                  <p>
+                    A responsive sign-in flow with custom client-side
+                    validation, now being extended into a full-stack app with
+                    its own API.
+                  </p>
+                  <ul class="project-card__highlights">
+                    <li>Validation in a separate, testable module</li>
+                    <li>
+                      Backend in progress: Express, MongoDB and JWT with
+                      refresh-token rotation
+                    </li>
+                  </ul>
+                  <ul class="tags">
+                    <li>JavaScript</li>
+                    <li>Node.js</li>
+                    <li>Express</li>
+                    <li>MongoDB</li>
+                    <li>JWT</li>
+                  </ul>
+                  <div class="project-card__links">
                     <a
-                      href="https://timothy-dev-tech.github.io/timothymuthuri/"
+                      href="https://timothy-dev-tech.github.io/LOGIN-PAGE-PROJECT/"
                       target="_blank"
                       rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Live demo →</a
                     >
-                      My Portfolio
-                    </a>
-                  </h3>
-                  <p>
-                    A responsive portfolio website built using HTML, CSS and
-                    JAVASCRIPT. Created to document my growth, showcase my work,
-                    and apply frontend development principles in a real-world
-                    project.
-                  </p>
-                  <a
-                    href="https://timothy-dev-tech.github.io/timothymuthuri/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-card__live-link"
-                  >
-                    Live Site →
-                  </a>
+                    <a
+                      href="https://github.com/Timothy-dev-Tech/LOGIN-PAGE-PROJECT"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Code →</a
+                    >
+                  </div>
                 </div>
               </article>
 
@@ -189,109 +149,251 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="project-card__image-link"
+                  tabindex="-1"
+                  aria-hidden="true"
                 >
                   <img
                     src="img/karu-tech-preview.png"
-                    alt="Karatina Tech & Repair website preview"
+                    alt=""
                     class="project-card__image"
                     loading="lazy"
                   />
                 </a>
                 <div class="project-card__body">
-                  <h3>
+                  <p class="badge">Live</p>
+                  <h4>Karatina Tech &amp; Repair</h4>
+                  <p>
+                    A business website for a local tech repair shop, built in
+                    multi-page and single-page versions on one design system.
+                  </p>
+                  <ul class="project-card__highlights">
+                    <li>Mobile-first responsive layout</li>
+                    <li>Working contact form and active-state navigation</li>
+                  </ul>
+                  <ul class="tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="project-card__links">
                     <a
                       href="https://timothy-dev-tech.github.io/Karatina-tech-repair/"
                       target="_blank"
                       rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Live site →</a
                     >
-                      Karatina Tech & Repair
-                    </a>
-                  </h3>
-                  <p>
-                    A business website for a local tech repair shop, featuring
-                    service listings, contact information, and a clean
-                    mobile-first layout.
-                  </p>
-                  <a
-                    href="https://timothy-dev-tech.github.io/Karatina-tech-repair/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-card__live-link"
-                  >
-                    Live Site →
-                  </a>
+                    <a
+                      href="https://github.com/Timothy-dev-Tech/Karatina-tech-repair"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Code →</a
+                    >
+                  </div>
                 </div>
               </article>
 
               <article class="project-card">
                 <a
-                  href="https://timothy-dev-tech.github.io/LOGIN-PAGE-PROJECT/"
+                  href="https://timothy-dev-tech.github.io/timothymuthuri/"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="project-card__image-link"
+                  tabindex="-1"
+                  aria-hidden="true"
                 >
                   <img
-                    src="img/login-page-preview.png"
-                    alt="Login Page Project preview"
+                    src="img/portfolio-preview.png"
+                    alt=""
                     class="project-card__image"
                     loading="lazy"
                   />
                 </a>
                 <div class="project-card__body">
-                  <h3>
+                  <p class="badge">Live</p>
+                  <h4>This Portfolio</h4>
+                  <p>
+                    The site you are on: hand-written HTML, CSS and JavaScript
+                    with no framework and no build step.
+                  </p>
+                  <ul class="project-card__highlights">
+                    <li>Design tokens and a mobile-first stylesheet</li>
+                    <li>
+                      Scroll-spy navigation and a contact form that submits
+                      without leaving the page
+                    </li>
+                  </ul>
+                  <ul class="tags">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                  </ul>
+                  <div class="project-card__links">
                     <a
-                      href="https://timothy-dev-tech.github.io/LOGIN-PAGE-PROJECT/"
+                      href="https://timothy-dev-tech.github.io/timothymuthuri/"
                       target="_blank"
                       rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Live site →</a
                     >
-                      Login Page Project
-                    </a>
-                  </h3>
-                  <p>
-                    A focused UI exercise building an accessible, responsive
-                    login form with client-side validation feedback and clean
-                    form styling.
-                  </p>
-                  <a
-                    href="https://timothy-dev-tech.github.io/LOGIN-PAGE-PROJECT"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-card__live-link"
-                  >
-                    Live Site →
-                  </a>
+                    <a
+                      href="https://github.com/Timothy-dev-Tech/timothymuthuri"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-arrow"
+                      >Code →</a
+                    >
+                  </div>
                 </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="work-group">
+            <h3 class="section-label">Team contributions</h3>
+
+            <div class="team-grid">
+              <article class="team-card">
+                <h4>Nettoon</h4>
+                <p class="team-card__role">Frontend contributor</p>
+                <p>
+                  Joined an existing streaming-platform codebase as a
+                  contributor. Redesigned the video upload modal with three tabs
+                  (video, series, short) that keep independent state, chip-based
+                  tag input, a searchable playlist picker and a discard
+                  confirmation when switching tabs mid-upload.
+                </p>
+                <ul class="tags">
+                  <li>Next.js</li>
+                  <li>React</li>
+                  <li>TypeScript</li>
+                  <li>Tailwind CSS</li>
+                </ul>
+              </article>
+
+              <article class="team-card">
+                <h4>SnapMart Online</h4>
+                <p class="team-card__role">Frontend, header and homepage</p>
+                <p>
+                  Part of a student team building an online store. Own the
+                  header and homepage foundation: shared global styles, the
+                  responsive header and navigation, working alongside a shared
+                  responsive stylesheet and feature branches.
+                </p>
+                <ul class="tags">
+                  <li>HTML</li>
+                  <li>CSS</li>
+                  <li>JavaScript</li>
+                  <li>Git &amp; GitHub</li>
+                </ul>
               </article>
             </div>
           </div>
         </div>
       </section>
-      <!-- RESUME -->
-      <section id="resume">
+
+      <!-- SKILLS -->
+      <section id="skills">
         <div class="container">
-          <div class="resume-content">
-            <h2>Resume</h2>
-            <p>
-              View my full professional background, or download a copy for your
-              records.
-            </p>
-            <div class="resume-actions">
-              <a
-                href="assets/Timothy-resume.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="resume-action"
-              >
-                View Resume
-              </a>
-              <a
-                href="assets/Timothy-resume.pdf"
-                download
-                class="resume-action"
-              >
-                Download Resume
-              </a>
+          <h2>Skills</h2>
+
+          <div class="skills-grid">
+            <div class="skills-group">
+              <h3 class="section-label">Languages</h3>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>TypeScript</li>
+                <li>Python</li>
+                <li>C++ (coursework)</li>
+              </ul>
             </div>
+
+            <div class="skills-group">
+              <h3 class="section-label">Frontend</h3>
+              <ul class="tags">
+                <li>React</li>
+                <li>Next.js</li>
+                <li>React Router</li>
+                <li>Tailwind CSS</li>
+                <li>shadcn/ui</li>
+                <li>Framer Motion</li>
+              </ul>
+            </div>
+
+            <div class="skills-group">
+              <h3 class="section-label">Backend &amp; data</h3>
+              <ul class="tags">
+                <li>Node.js</li>
+                <li>Express</li>
+                <li>REST APIs</li>
+                <li>MongoDB</li>
+                <li>Mongoose</li>
+                <li>JWT auth</li>
+                <li>SQL</li>
+              </ul>
+            </div>
+
+            <div class="skills-group">
+              <h3 class="section-label">Tools &amp; testing</h3>
+              <ul class="tags">
+                <li>Git &amp; GitHub</li>
+                <li>VS Code</li>
+                <li>Vitest</li>
+                <li>Figma</li>
+                <li>pnpm</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="skills-note">
+            Currently learning: PostgreSQL and MySQL through hands-on practice
+            projects, and FastAPI to pair with Python.
+          </p>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="container">
+          <h2>About</h2>
+
+          <div class="about-layout">
+            <div class="about-content">
+              <p>
+                I'm a second-year Computer Science student at Karatina
+                University in Kenya. I build responsive web interfaces and the
+                APIs behind them, and I care about clean structure,
+                accessibility and code I can explain line by line.
+              </p>
+              <p>
+                I learn by shipping: each project here started as an exercise
+                and was pushed until it behaved like a real product. Beyond the
+                web, I'm working towards software engineering and AI, with
+                Python and SQL as the next layers.
+              </p>
+            </div>
+
+            <dl class="facts">
+              <div class="facts__row">
+                <dt>Based in</dt>
+                <dd>Nairobi, Kenya</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Studying</dt>
+                <dd>BSc Computer Science, Karatina University (2028)</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Focus</dt>
+                <dd>Frontend, growing into full-stack</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Brand</dt>
+                <dd>TimSol Technologies</dd>
+              </div>
+            </dl>
           </div>
         </div>
       </section>
@@ -299,136 +401,137 @@
       <!-- CONTACT -->
       <section id="contact">
         <div class="container">
-          <div class="contact-content">
-            <h2>Contact</h2>
-            <p class="contact-lead">
-              Interested in working together, discussing a project, or
-              connecting professionally? Feel free to reach out.
-            </p>
+          <h2>Contact</h2>
+          <p class="contact-lead">
+            I'm looking for internship and junior developer roles. If you have
+            an opportunity or a project in mind, send a message and I'll reply
+            as soon as I can.
+          </p>
 
-            <div class="contact-layout">
-              <div class="contact-info">
-                <ul class="social-links">
-                  <li>
-                    <a
-                      href="https://github.com/Timothy-dev-Tech"
-                      target="_blank"
-                      rel="noopener noreferrer"
+          <div class="contact-layout">
+            <div class="contact-info">
+              <ul class="social-links">
+                <li>
+                  <a
+                    href="https://github.com/Timothy-dev-Tech"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
                     >
-                      <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                        ></path>
-                      </svg>
-                      GitHub
-                    </a>
-                  </li>
-                  <li>
-                    <a
-                      href="https://linkedin.com/in/timothy-anamba"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      ></path>
+                    </svg>
+                    GitHub
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://linkedin.com/in/timothy-anamba"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
                     >
-                      <svg
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                        ></path>
-                        <rect x="2" y="9" width="4" height="12"></rect>
-                        <circle cx="4" cy="4" r="2"></circle>
-                      </svg>
-                      LinkedIn
-                    </a>
-                  </li>
-                </ul>
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      ></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    LinkedIn
+                  </a>
+                </li>
+              </ul>
 
-                <p class="contact-status">
-                  Currently open to internship and junior frontend developer
-                  opportunities.
-                </p>
+              <p class="contact-status">
+                Based in Nairobi, Kenya. Available for internships, junior
+                roles and small freelance projects.
+              </p>
+            </div>
+
+            <form
+              class="contact-form"
+              id="contact-form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="8ee84554-3197-44a8-a245-4c9314369b35"
+              />
+              <input
+                type="hidden"
+                name="subject"
+                value="New message from portfolio contact"
+              />
+              <input
+                class="form-botcheck"
+                type="checkbox"
+                name="botcheck"
+                tabindex="-1"
+                autocomplete="off"
+                aria-hidden="true"
+              />
+
+              <div class="form-group">
+                <label for="contact-name">Name</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  autocomplete="name"
+                  required
+                />
               </div>
 
-              <form
-                class="contact-form"
-                id="contact-form"
-                action="https://api.web3forms.com/submit"
-                method="POST"
-              >
+              <div class="form-group">
+                <label for="contact-email">Email</label>
                 <input
-                  type="hidden"
-                  name="access_key"
-                  value="8ee84554-3197-44a8-a245-4c9314369b35"
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  autocomplete="email"
+                  required
                 />
-                <input
-                  type="hidden"
-                  name="subject"
-                  value="New message from portfolio contact"
-                />
-                <input
-                  class="form-botcheck"
-                  type="checkbox"
-                  name="botcheck"
-                  tabindex="-1"
-                  autocomplete="off"
-                  aria-hidden="true"
-                />
+              </div>
 
-                <div class="form-group">
-                  <label for="contact-name">Name</label>
-                  <input
-                    type="text"
-                    id="contact-name"
-                    name="name"
-                    autocomplete="name"
-                    required
-                  />
-                </div>
+              <div class="form-group">
+                <label for="contact-message">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
 
-                <div class="form-group">
-                  <label for="contact-email">Email</label>
-                  <input
-                    type="email"
-                    id="contact-email"
-                    name="email"
-                    autocomplete="email"
-                    required
-                  />
-                </div>
-
-                <div class="form-group">
-                  <label for="contact-message">Message</label>
-                  <textarea
-                    id="contact-message"
-                    name="message"
-                    rows="5"
-                    required
-                  ></textarea>
-                </div>
-
-                <button type="submit" class="form-submit">Send Message</button>
-                <p
-                  class="form-status"
-                  id="form-status"
-                  role="status"
-                  aria-live="polite"
-                ></p>
-              </form>
-            </div>
+              <button type="submit" class="btn btn--primary form-submit">
+                Send message
+              </button>
+              <p
+                class="form-status"
+                id="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+            </form>
           </div>
         </div>
       </section>
@@ -485,7 +588,7 @@
             </a>
           </li>
         </ul>
-        <p>&copy; 2026 Timothy Muthuri. All rights reserved.</p>
+        <p>&copy; 2026 Timothy Muthuri. Built with plain HTML, CSS and JavaScript.</p>
       </div>
     </footer>
     <script src="js/index.js"></script>
