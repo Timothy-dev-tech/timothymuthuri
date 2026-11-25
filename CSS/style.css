@@ -373,29 +373,6 @@ button:focus-visible {
   max-width: 44rem;
 }
 
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  margin-bottom: var(--space-md);
-  padding: 0.25rem 0.75rem;
-  border: 1px solid var(--color-border);
-  border-radius: 999px;
-  background-color: var(--color-surface);
-  font-family: var(--font-mono);
-  font-size: 0.8125rem;
-  color: var(--color-muted);
-}
-
-.status-pill::before {
-  content: "";
-  width: 0.5rem;
-  height: 0.5rem;
-  border-radius: 50%;
-  background-color: var(--color-success);
-  flex-shrink: 0;
-}
-
 .hero-content h1 {
   font-size: clamp(2.25rem, 6vw, 3.75rem);
   letter-spacing: -0.02em;
@@ -472,7 +449,7 @@ main section h2 {
 
 .project-card__image {
   width: 100%;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 2 / 1;
   object-fit: cover;
   border-bottom: 1px solid var(--color-border);
 }
@@ -662,7 +639,7 @@ main section h2 {
   transition: color var(--transition);
 }
 
-.social-links a svg {
+.social-icon {
   width: 1.125rem;
   height: 1.125rem;
   flex-shrink: 0;
@@ -786,11 +763,6 @@ footer p {
   color: var(--color-accent);
 }
 
-.footer-social svg {
-  width: 1.125rem;
-  height: 1.125rem;
-}
-
 /* ==========================================================================
    MEDIA QUERIES
    Mobile-first throughout: every rule above is the small-screen default and
@@ -847,12 +819,6 @@ footer p {
     padding-block: 0;
   }
 
-  /* Project cards: one per row, so use a wider, shorter image crop */
-  .project-card__image {
-    aspect-ratio: 2.4 / 1;
-    object-position: top;
-  }
-
   .team-grid {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-lg);
@@ -873,12 +839,6 @@ footer p {
   .projects-grid {
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-lg);
-  }
-
-  /* Three narrow cards: back to the taller image crop */
-  .project-card__image {
-    aspect-ratio: 16 / 10;
-    object-position: center;
   }
 
   .skills-grid {
