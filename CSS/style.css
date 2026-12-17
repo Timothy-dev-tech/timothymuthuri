@@ -615,6 +615,25 @@ main section h2 {
   margin-bottom: var(--space-xs);
 }
 
+.skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+  align-items: center;
+}
+
+.skill-badges li {
+  display: flex;
+  max-width: 100%;
+}
+
+.skill-badges img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 1.875rem;
+}
+
 .skills-note {
   max-width: var(--measure);
   margin-top: var(--space-lg);
