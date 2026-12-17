@@ -1,5 +1,38 @@
 const navToggle = document.getElementById('nav-toggle');
 const siteNav = document.getElementById('site-nav');
+const themeToggle = document.getElementById('theme-toggle');
+
+function setTheme(theme) {
+  const isDark = theme === 'dark';
+  document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+  themeToggle.setAttribute(
+    'aria-label',
+    `Switch to ${isDark ? 'light' : 'dark'} theme`,
+  );
+  themeToggle.querySelector('.theme-toggle__icon').textContent = isDark
+    ? '☀'
+    : '☾';
+  themeToggle.querySelector('.theme-toggle__label').textContent = isDark
+    ? 'Light'
+    : 'Dark';
+
+  const themeColor = document.querySelector('meta[name="theme-color"]');
+  themeColor?.setAttribute('content', isDark ? '#151a20' : '#2A6A8F');
+
+  try {
+    localStorage.setItem('portfolio-theme', isDark ? 'dark' : 'light');
+  } catch {
+    // Theme switching still works for this page when storage is unavailable.
+  }
+}
+
+setTheme(document.documentElement.dataset.theme || 'light');
+
+themeToggle.addEventListener('click', () => {
+  const isDark = document.documentElement.dataset.theme === 'dark';
+  setTheme(isDark ? 'light' : 'dark');
+});
 
 function setNavigationState(isOpen) {
   navToggle.setAttribute('aria-expanded', String(isOpen));

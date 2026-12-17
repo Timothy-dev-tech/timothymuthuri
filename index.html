@@ -9,6 +9,16 @@
       content="Timothy Muthuri is a Computer Science student in Kenya building responsive web interfaces and the APIs behind them with React, TypeScript, Node.js and MongoDB."
     />
     <meta name="theme-color" content="#2A6A8F" />
+    <script>
+      try {
+        const savedTheme = localStorage.getItem('portfolio-theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+      } catch {
+        // The page still works when browser storage is unavailable.
+      }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -32,6 +42,17 @@
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
+
+        <button
+          class="theme-toggle"
+          id="theme-toggle"
+          type="button"
+          aria-label="Switch to dark theme"
+          aria-pressed="false"
+        >
+          <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+          <span class="theme-toggle__label">Dark</span>
+        </button>
 
         <button
           class="nav-toggle"
@@ -536,7 +557,7 @@
             </a>
           </li>
         </ul>
-        <p>&copy; 2026 Timothy Muthuri. Built with plain HTML, CSS and JavaScript.</p>
+        <p>&copy; 2026 Timothy Muthuri. All Rights Reserved. </p>
       </div>
     </footer>
     <script src="js/index.js"></script>
