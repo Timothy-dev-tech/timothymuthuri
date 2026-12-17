@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timothymuthuri.vercel.app/sitemap.xml
