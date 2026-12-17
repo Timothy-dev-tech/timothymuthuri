@@ -55,3 +55,8 @@ See the [Work section](https://timothymuthuri.vercel.app/#work) for project desc
 ## Contact
 
 Use the [contact form](https://timothymuthuri.vercel.app/#contact) or connect through [GitHub](https://github.com/Timothy-dev-Tech) and [LinkedIn](https://linkedin.com/in/timothy-anamba).
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
