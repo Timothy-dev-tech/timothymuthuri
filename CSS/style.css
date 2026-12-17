@@ -155,7 +155,9 @@ button:focus-visible {
   transition:
     background-color var(--transition),
     border-color var(--transition),
-    color var(--transition);
+    color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
 }
 
 .btn--primary {
@@ -165,6 +167,8 @@ button:focus-visible {
 
 .btn--primary:hover {
   background-color: var(--color-accent-strong);
+  transform: translateY(-2px);
+  box-shadow: 0 0.375rem 0.875rem rgb(20 30 40 / 16%);
 }
 
 .btn--secondary {
@@ -176,6 +180,12 @@ button:focus-visible {
 .btn--secondary:hover {
   border-color: var(--color-accent);
   color: var(--color-accent);
+  transform: translateY(-2px);
+  box-shadow: 0 0.375rem 0.875rem rgb(20 30 40 / 10%);
+}
+
+.btn:active {
+  transform: translateY(0) scale(0.98);
 }
 
 .btn:disabled {
@@ -213,15 +223,18 @@ button:focus-visible {
 
 /* Text link with trailing arrow */
 .link-arrow {
+  display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.875rem;
   color: var(--color-accent);
-  border-bottom: 1px solid transparent;
-  transition: border-color var(--transition);
+  transform-origin: left center;
+  transition: color var(--transition), transform var(--transition);
 }
 
-.link-arrow:hover {
-  border-bottom-color: var(--color-accent);
+.link-arrow:hover,
+.link-arrow:focus-visible {
+  color: var(--color-accent-strong);
+  transform: scale(0.98);
 }
 
 /* Status badges on cards */
@@ -481,10 +494,19 @@ main section h2 {
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   overflow: hidden;
-  transition: border-color var(--transition);
+  transition:
+    border-color var(--transition),
+    transform var(--transition),
+    box-shadow var(--transition);
 }
 
 .project-card:hover {
+  border-color: var(--color-accent);
+  transform: translateY(-3px) scale(0.99);
+  box-shadow: 0 0.75rem 1.5rem rgb(20 30 40 / 12%);
+}
+
+.project-card:focus-within {
   border-color: var(--color-accent);
 }
 
@@ -690,6 +712,10 @@ main section h2 {
   flex-shrink: 0;
 }
 
+:root[data-theme="dark"] .social-icon {
+  filter: brightness(0) invert(1);
+}
+
 .social-links a:hover {
   color: var(--color-text);
 }
@@ -808,6 +834,11 @@ footer p {
   color: var(--color-accent);
 }
 
+.footer-social a:hover .social-icon {
+  filter: brightness(0) saturate(100%) invert(76%) sepia(27%) saturate(755%)
+    hue-rotate(165deg) brightness(96%) contrast(88%);
+}
+
 /* ==========================================================================
    MEDIA QUERIES
    Mobile-first throughout: every rule above is the small-screen default and
@@ -827,6 +858,12 @@ footer p {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+
+  .project-card:hover,
+  .btn:hover,
+  .link-arrow:hover {
+    transform: none;
   }
 }
 
