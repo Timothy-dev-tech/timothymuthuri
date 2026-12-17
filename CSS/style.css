@@ -686,13 +686,13 @@ main section h2 {
   color: var(--color-muted);
   line-height: 1.7;
   max-width: var(--measure);
-  margin-bottom: var(--space-lg);
+  margin-bottom: var(--space-md);
 }
 
 /* Mobile-first: single column by default */
 .contact-layout {
   display: grid;
-  gap: var(--space-lg);
+  gap: var(--space-md);
 }
 
 .contact-info {
@@ -745,6 +745,10 @@ main section h2 {
   display: flex;
   flex-direction: column;
   gap: var(--space-md);
+  padding: var(--space-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface);
 }
 
 /* Web3Forms spam trap: must never be visible */
@@ -791,7 +795,7 @@ main section h2 {
 }
 
 .form-submit {
-  align-self: flex-start;
+  align-self: stretch;
 }
 
 .form-status {
@@ -891,7 +895,7 @@ footer p {
   }
 }
 
-/* 768px and up: horizontal nav, two-column team/skills/about layouts */
+/* 768px and up: horizontal nav and two-column content layouts */
 @media (min-width: 768px) {
   .nav-toggle {
     display: none;
@@ -930,6 +934,20 @@ footer p {
     grid-template-columns: 1.4fr 1fr;
     gap: var(--space-2xl);
   }
+
+  .contact-layout {
+    grid-template-columns: 1fr 1.5fr;
+    align-items: start;
+    gap: var(--space-md);
+  }
+
+  .contact-info {
+    padding-top: var(--space-sm);
+  }
+
+  .form-submit {
+    align-self: flex-end;
+  }
 }
 
 @media (max-width: 380px) {
@@ -964,8 +982,6 @@ footer p {
   }
 
   .contact-layout {
-    grid-template-columns: 1fr 1.5fr;
-    align-items: start;
-    gap: var(--space-2xl);
+    gap: var(--space-lg);
   }
 }
