@@ -634,13 +634,6 @@ main section h2 {
   height: 1.875rem;
 }
 
-.skills-note {
-  max-width: var(--measure);
-  margin-top: var(--space-lg);
-  font-size: 0.9375rem;
-  color: var(--color-muted);
-}
-
 /* ABOUT */
 
 .about-layout {
@@ -967,7 +960,7 @@ footer p {
   }
 
   .skills-grid {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .contact-layout {
