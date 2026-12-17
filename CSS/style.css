@@ -54,10 +54,10 @@ a {
   --color-on-accent: #ffffff;
   --color-success: var(--brand-green);
   --color-error: #b42318;
-  --project-action-bg: #111827;
-  --project-action-text: #ffffff;
-  --project-action-icon-bg: #ffffff;
-  --project-action-icon: #111827;
+  --button-bg: #111827;
+  --button-text: #ffffff;
+  --button-icon-bg: #ffffff;
+  --button-icon: #111827;
 
   /* Typography */
   --font-heading: "Space Grotesk", sans-serif;
@@ -99,10 +99,10 @@ a {
   --color-on-accent: #12202a;
   --color-success: #72c997;
   --color-error: #ff8d83;
-  --project-action-bg: #edf2f7;
-  --project-action-text: #151a20;
-  --project-action-icon-bg: #151a20;
-  --project-action-icon: #edf2f7;
+  --button-bg: #edf2f7;
+  --button-text: #151a20;
+  --button-icon-bg: #151a20;
+  --button-icon: #edf2f7;
 }
 
 /* BASE */
@@ -153,43 +153,47 @@ button:focus-visible {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.625rem var(--space-md);
-  border: 1px solid transparent;
-  border-radius: 0.375rem;
-  font-family: var(--font-mono);
+  min-height: 2.75rem;
+  padding: 0.5rem 1.25rem;
+  border: 1px solid var(--button-bg);
+  border-radius: 999px;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  font-family: var(--font-body);
   font-size: 0.875rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
   transition:
-    background-color var(--transition),
     border-color var(--transition),
+    background-color var(--transition),
+    box-shadow var(--transition),
     color var(--transition),
-    transform var(--transition),
-    box-shadow var(--transition);
+    transform var(--transition);
 }
 
-.btn--primary {
-  background-color: var(--color-accent);
-  color: var(--color-on-accent);
+.btn__icon {
+  display: grid;
+  flex: 0 0 2rem;
+  width: 2rem;
+  height: 2rem;
+  place-items: center;
+  border-radius: 50%;
+  background-color: var(--button-icon-bg);
+  color: var(--button-icon);
+  font-size: 1rem;
+  transition: transform var(--transition);
 }
 
-.btn--primary:hover {
-  background-color: var(--color-accent-strong);
+.btn:hover {
+  border-color: var(--button-bg);
+  background-color: var(--button-bg);
+  color: var(--button-text);
   transform: translateY(-2px);
   box-shadow: 0 0.375rem 0.875rem rgb(20 30 40 / 16%);
 }
 
-.btn--secondary {
-  background-color: var(--color-surface);
-  border-color: var(--color-border);
-  color: var(--color-text);
-}
-
-.btn--secondary:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
-  transform: translateY(-2px);
-  box-shadow: 0 0.375rem 0.875rem rgb(20 30 40 / 10%);
+.btn:hover .btn__icon {
+  transform: translate(2px, -2px);
 }
 
 .btn:active {
@@ -525,47 +529,7 @@ main section h2 {
 .project-card__links .btn {
   justify-content: space-between;
   gap: 0.75rem;
-  min-height: 2.75rem;
   padding: 0.375rem 0.375rem 0.375rem 1rem;
-  border-color: var(--project-action-bg);
-  border-radius: 999px;
-  background-color: var(--project-action-bg);
-  color: var(--project-action-text);
-  font-family: var(--font-body);
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition:
-    border-color var(--transition),
-    background-color var(--transition),
-    box-shadow var(--transition),
-    color var(--transition),
-    transform var(--transition);
-}
-
-.project-card__links .btn::after {
-  content: "↗";
-  display: grid;
-  flex: 0 0 2rem;
-  width: 2rem;
-  height: 2rem;
-  place-items: center;
-  border-radius: 50%;
-  background-color: var(--project-action-icon-bg);
-  color: var(--project-action-icon);
-  font-size: 1rem;
-  transition: transform var(--transition);
-}
-
-.project-card__links .btn:hover {
-  border-color: var(--project-action-bg);
-  background-color: var(--project-action-bg);
-  color: var(--project-action-text);
-  transform: translateY(-2px);
-  box-shadow: 0 0.375rem 0.875rem rgb(20 30 40 / 16%);
-}
-
-.project-card__links .btn:hover::after {
-  transform: translate(2px, -2px);
 }
 
 .project-card .tags {
@@ -885,7 +849,7 @@ footer p {
     transform: none;
   }
 
-  .project-card__links .btn:hover::after {
+  .btn:hover .btn__icon {
     transform: none;
   }
 }
